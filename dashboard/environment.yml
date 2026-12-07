@@ -1,0 +1,7 @@
+name: odi_dashboard
+channels:
+  - snowflake
+dependencies:
+  - streamlit
+  - altair
+  - snowflake-snowpark-python

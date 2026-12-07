@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.p8
+*.key
+*.toml
+*.zip
+*.json
+__pycache__/
+*.pyc
